@@ -1,0 +1,356 @@
+Analyzing e_biz_track_app...                                    
+
+   info • Constructors in '@immutable' classes should be declared as 'const' • lib/src/app/presentation/app.dart:34:3 • prefer_const_constructors_in_immutables
+   info • The import of 'package:auto_route/annotations.dart' is unnecessary because all of the used elements are also provided by the import of 'package:auto_route/auto_route.dart' • lib/src/app/presentation/bottom_navbar_screen.dart:1:8 • unnecessary_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/app/presentation/bottom_navbar_screen.dart:83:39 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/src/app/presentation/widgets/app_gradient_otp_field.dart:21:9 • use_super_parameters
+   info • Statements in a for should be enclosed in a block • lib/src/app/presentation/widgets/app_gradient_otp_field.dart:63:35 • curly_braces_in_flow_control_structures
+   info • Statements in a for should be enclosed in a block • lib/src/app/presentation/widgets/app_gradient_otp_field.dart:64:42 • curly_braces_in_flow_control_structures
+   info • 'RawKeyboardListener' is deprecated and shouldn't be used. Use KeyboardListener instead. This feature was deprecated after v3.18.0-2.0.pre • lib/src/app/presentation/widgets/app_gradient_otp_field.dart:101:18 • deprecated_member_use
+   info • 'RawKeyDownEvent' is deprecated and shouldn't be used. Use KeyDownEvent instead. This feature was deprecated after v3.18.0-2.0.pre • lib/src/app/presentation/widgets/app_gradient_otp_field.dart:104:28 • deprecated_member_use
+warning • Unused import: '../helper/database_helper.dart' • lib/src/core/databse_repositories/organization_repository.dart:3:8 • unused_import
+warning • Unused import: '../helper/database_helper.dart' • lib/src/core/databse_repositories/sync_logger.dart:9:8 • unused_import
+   info • Don't invoke 'print' in production code • lib/src/core/databse_repositories/sync_logger.dart:45:5 • avoid_print
+warning • Unused import: '../helper/database_helper.dart' • lib/src/core/databse_repositories/user_repository.dart:3:8 • unused_import
+   info • Uses 'await' on an instance of 'GetIt', which is not a subtype of 'Future' • lib/src/core/di/injection.dart:18:3 • await_only_futures
+   info • Import of a library in the 'lib/src' directory of another package • lib/src/core/di/register_modules.dart:3:8 • implementation_imports
+warning • Unused import: 'package:flutter_bloc/flutter_bloc.dart' • lib/src/core/di/register_modules.dart:8:8 • unused_import
+warning • Unused import: 'package:flutter_secure_storage/flutter_secure_storage.dart' • lib/src/core/di/register_modules.dart:9:8 • unused_import
+warning • Unused import: 'package:get_it/get_it.dart' • lib/src/core/di/register_modules.dart:10:8 • unused_import
+warning • Unused import: 'injection.dart' • lib/src/core/di/register_modules.dart:31:8 • unused_import
+   info • 'printTime' is deprecated and shouldn't be used. Use `dateTimeFormat` with `DateTimeFormat.onlyTimeAndSinceStart` or `DateTimeFormat.none` instead • lib/src/core/di/register_modules.dart:54:7 • deprecated_member_use
+   info • Don't invoke 'print' in production code • lib/src/core/di/register_modules.dart:95:17 • avoid_print
+   info • Use interpolation to compose strings and values • lib/src/core/di/register_modules.dart:96:26 • prefer_interpolation_to_compose_strings
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/src/core/di/register_modules.dart:101:20 • deprecated_member_use
+   info • Don't invoke 'print' in production code • lib/src/core/di/register_modules.dart:102:17 • avoid_print
+warning • The annotation 'factory' can only be used on methods • lib/src/core/di/register_modules.dart:225:4 • invalid_annotation_target
+warning • The annotation 'factory' can only be used on methods • lib/src/core/di/register_modules.dart:228:4 • invalid_annotation_target
+warning • The annotation 'factory' can only be used on methods • lib/src/core/di/register_modules.dart:232:4 • invalid_annotation_target
+   info • 'DefaultHttpClientAdapter' is deprecated and shouldn't be used. Use IOHttpClientAdapter instead. This will be removed in 6.0.0 • lib/src/core/di/register_modules.dart:236:39 • deprecated_member_use
+   info • 'OnHttpClientCreate' is deprecated and shouldn't be used. Use CreateHttpClient instead. This will be removed in 6.0.0 • lib/src/core/di/register_modules.dart:238:3 • deprecated_member_use
+   info • Field overrides a field inherited from 'IOHttpClientAdapter' • lib/src/core/di/register_modules.dart:238:23 • overridden_fields
+warning • The annotation 'JsonSerializable.new' can only be used on classes • lib/src/core/errors/app_exceptions.dart:12:4 • invalid_annotation_target
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/src/core/errors/app_exceptions.dart:23:37 • deprecated_member_use
+   info • Don't invoke 'print' in production code • lib/src/core/helper/storage_helper.dart:16:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/core/helper/storage_helper.dart:18:7 • avoid_print
+warning • Duplicate import • lib/src/core/routes/app_router.dart:34:8 • duplicate_import
+   info • The constant name 'BASE_URL' isn't a lowerCamelCase identifier • lib/src/core/secret/env.dart:1:7 • constant_identifier_names
+   info • The constant name 'SUPABASE_URL' isn't a lowerCamelCase identifier • lib/src/core/secret/env.dart:2:7 • constant_identifier_names
+   info • The constant name 'SUPABASE_ANON_KEY' isn't a lowerCamelCase identifier • lib/src/core/secret/env.dart:3:7 • constant_identifier_names
+   info • 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre • lib/src/core/theme/app_theme.dart:17:9 • deprecated_member_use
+   info • 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre • lib/src/core/theme/app_theme.dart:52:9 • deprecated_member_use
+   info • The type parameter name 'Type' matches a visible type name • lib/src/core/usecase/usecase.dart:6:24 • avoid_types_as_parameter_names
+   info • Don't invoke 'print' in production code • lib/src/core/utils/session_manager.dart:81:11 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/core/utils/session_manager.dart:125:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/core/utils/session_manager.dart:143:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/core/utils/session_manager.dart:144:5 • avoid_print
+warning • The operand can't be 'null', so the condition is always 'false' • lib/src/core/utils/utilities.dart:39:17 • unnecessary_null_comparison
+warning • Dead code • lib/src/core/utils/utilities.dart:39:26 • dead_code
+   info • The import of 'package:auto_route/annotations.dart' is unnecessary because all of the used elements are also provided by the import of 'package:auto_route/auto_route.dart' • lib/src/features/app_start/presentation/screens/on_boarding_screen.dart:1:8 • unnecessary_import
+warning • Unused import: 'package:ledgify/src/core/extensions/text_style_extension.dart' • lib/src/features/app_start/presentation/screens/on_boarding_screen.dart:7:8 • unused_import
+warning • The annotation 'JsonKey.new' can only be used on fields or getters • lib/src/features/auth/data/model/auth_response/auth_response.dart:10:6 • invalid_annotation_target
+warning • The annotation 'JsonKey.new' can only be used on fields or getters • lib/src/features/auth/data/model/auth_response/auth_response.dart:27:6 • invalid_annotation_target
+warning • The annotation 'JsonKey.new' can only be used on fields or getters • lib/src/features/auth/data/model/auth_response/auth_response.dart:29:6 • invalid_annotation_target
+warning • The annotation 'JsonKey.new' can only be used on fields or getters • lib/src/features/auth/data/model/auth_response/auth_response.dart:30:6 • invalid_annotation_target
+warning • The annotation 'JsonKey.new' can only be used on fields or getters • lib/src/features/auth/data/model/auth_response/auth_response.dart:44:6 • invalid_annotation_target
+warning • The annotation 'JsonKey.new' can only be used on fields or getters • lib/src/features/auth/data/model/auth_response/auth_response.dart:47:6 • invalid_annotation_target
+warning • The annotation 'JsonKey.new' can only be used on fields or getters • lib/src/features/auth/data/model/auth_response/auth_response.dart:48:6 • invalid_annotation_target
+   info • Don't invoke 'print' in production code • lib/src/features/auth/data/repository/auth_repository_impl.dart:110:9 • avoid_print
+warning • Unused import: 'package:flutter_secure_storage/flutter_secure_storage.dart' • lib/src/features/auth/data/source/auth_remote_source.dart:7:8 • unused_import
+   info • Don't invoke 'print' in production code • lib/src/features/auth/data/source/auth_remote_source.dart:128:9 • avoid_print
+warning • Unused import: 'package:ledgify/src/features/auth/data/model/otp_response/otp_response.dart' • lib/src/features/auth/domain/entities/usecase/login_usecase.dart:4:8 • unused_import
+warning • Unused import: 'package:ledgify/src/features/auth/domain/entities/params/send_resend_otp_params.dart' • lib/src/features/auth/domain/entities/usecase/login_usecase.dart:6:8 • unused_import
+warning • Unused import: 'package:ledgify/src/features/auth/data/model/otp_response/otp_response.dart' • lib/src/features/auth/domain/entities/usecase/verify_otp_usecase.dart:4:8 • unused_import
+warning • Unused import: 'package:ledgify/src/features/auth/domain/entities/params/send_resend_otp_params.dart' • lib/src/features/auth/domain/entities/usecase/verify_otp_usecase.dart:5:8 • unused_import
+warning • Unused import: 'package:ledgify/src/core/usecase/usecase.dart' • lib/src/features/auth/presentation/cubit/fetch_db_cubit/fetch_db_cubit.dart:7:8 • unused_import
+   info • Don't invoke 'print' in production code • lib/src/features/auth/presentation/cubit/fetch_db_cubit/fetch_db_cubit.dart:37:11 • avoid_print
+warning • Unused import: 'package:firebase_auth/firebase_auth.dart' • lib/src/features/auth/presentation/cubit/login_cubit/login_cubit.dart:2:8 • unused_import
+warning • Unused import: '../../../data/model/otp_response/otp_response.dart' • lib/src/features/auth/presentation/cubit/login_cubit/login_cubit.dart:10:8 • unused_import
+   info • Don't invoke 'print' in production code • lib/src/features/auth/presentation/cubit/login_cubit/login_cubit.dart:36:11 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/auth/presentation/cubit/send_resend_otp_cubit/send_resend_otp_cubit.dart:36:11 • avoid_print
+warning • Unused import: '../../../data/model/otp_response/otp_response.dart' • lib/src/features/auth/presentation/cubit/verify_otp_cubit/verify_otp_cubit.dart:9:8 • unused_import
+   info • The variable name 'VerifyOtp' isn't a lowerCamelCase identifier • lib/src/features/auth/presentation/cubit/verify_otp_cubit/verify_otp_cubit.dart:20:16 • non_constant_identifier_names
+   info • Don't invoke 'print' in production code • lib/src/features/auth/presentation/cubit/verify_otp_cubit/verify_otp_cubit.dart:35:11 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/auth/presentation/screens/downloading_profile_screen.dart:59:13 • avoid_print
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/auth/presentation/screens/downloading_profile_screen.dart:111:17 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/auth/presentation/screens/downloading_profile_screen.dart:113:17 • use_build_context_synchronously
+   info • The import of 'package:auto_route/annotations.dart' is unnecessary because all of the used elements are also provided by the import of 'package:auto_route/auto_route.dart' • lib/src/features/auth/presentation/screens/login_screen.dart:1:8 • unnecessary_import
+warning • Unused import: 'package:firebase_auth/firebase_auth.dart' • lib/src/features/auth/presentation/screens/login_screen.dart:4:8 • unused_import
+   info • Don't invoke 'print' in production code • lib/src/features/auth/presentation/screens/login_screen.dart:127:21 • avoid_print
+   info • The import of 'package:auto_route/annotations.dart' is unnecessary because all of the used elements are also provided by the import of 'package:auto_route/auto_route.dart' • lib/src/features/auth/presentation/screens/otp_screen.dart:3:8 • unnecessary_import
+   info • Don't invoke 'print' in production code • lib/src/features/auth/presentation/screens/otp_screen.dart:162:15 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/auth/presentation/screens/otp_screen.dart:194:17 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/bank/presentation/cubit/add_bank_cubit/add_bank_cubit.dart:17:5 • avoid_print
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/bank/presentation/screens/add_bank_screen.dart:81:7 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/bank/presentation/screens/add_bank_screen.dart:97:5 • use_build_context_synchronously
+   info • Don't invoke 'print' in production code • lib/src/features/bank/presentation/screens/add_bank_screen.dart:110:13 • avoid_print
+   info • Unnecessary use of multiple underscores • lib/src/features/bank/presentation/screens/bank_detail_screen.dart:299:29 • unnecessary_underscores
+   info • Unnecessary use of multiple underscores • lib/src/features/bank/presentation/screens/bank_screen.dart:80:35 • unnecessary_underscores
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/bank/presentation/screens/bank_screen.dart:239:25 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/bank/presentation/screens/bank_screen.dart:241:27 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/bank/presentation/screens/bank_screen.dart:245:5 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/bank/presentation/screens/bank_screen.dart:246:27 • use_build_context_synchronously
+warning • Unused import: 'package:flutter/material.dart' • lib/src/features/cheque/presentation/screens/cheque_actions_extension.dart:1:8 • unused_import
+warning • Unused import: 'package:flutter_bloc/flutter_bloc.dart' • lib/src/features/cheque/presentation/screens/cheque_actions_extension.dart:2:8 • unused_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/cheque/presentation/screens/cheque_screen.dart:144:47 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/cheque/presentation/screens/cheque_screen.dart:145:43 • deprecated_member_use
+   info • Unnecessary use of multiple underscores • lib/src/features/cheque/presentation/screens/cheque_screen.dart:166:29 • unnecessary_underscores
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/cheque/presentation/screens/cheque_screen.dart:181:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/cheque/presentation/screens/cheque_screen.dart:223:42 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/cheque/presentation/screens/cheque_screen.dart:318:22 • deprecated_member_use
+warning • The declaration '_sumByPredicate' isn't referenced • lib/src/features/home/dashboard/data/repository/dashboard_repository_impl.dart:117:10 • unused_element
+warning • The value of the local variable 'notes' isn't used • lib/src/features/home/dashboard/data/repository/dashboard_repository_impl.dart:234:13 • unused_local_variable
+   info • The import of 'package:auto_route/annotations.dart' is unnecessary because all of the used elements are also provided by the import of 'package:auto_route/auto_route.dart' • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:4:8 • unnecessary_import
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:118:7 • use_build_context_synchronously
+   info • Statements in an if should be enclosed in a block • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:222:15 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:226:15 • curly_braces_in_flow_control_structures
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:465:29 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:527:48 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:586:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:597:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:627:39 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:688:27 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:705:48 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:709:37 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:749:54 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:879:46 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:967:45 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:1094:41 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:1157:50 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/dashboard/presentation/screens/dashboard_screen.dart:1416:44 • deprecated_member_use
+warning • Unused import: '../../domain/entities/product_unit_assignment.dart' • lib/src/features/home/inventory/data/repository/inventory_repository_impl.dart:12:8 • unused_import
+   info • Don't invoke 'print' in production code • lib/src/features/home/inventory/data/repository/inventory_repository_impl.dart:20:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/inventory/data/repository/inventory_repository_impl.dart:43:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/inventory/data/repository/inventory_repository_impl.dart:46:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/inventory/data/repository/inventory_repository_impl.dart:56:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/inventory/data/repository/inventory_repository_impl.dart:108:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/inventory/data/repository/inventory_repository_impl.dart:112:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/inventory/data/repository/inventory_repository_impl.dart:242:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/inventory/data/repository/inventory_repository_impl.dart:253:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/inventory/data/repository/inventory_repository_impl.dart:266:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/inventory/data/repository/unit_repository_impl.dart:15:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/inventory/data/repository/unit_repository_impl.dart:35:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/inventory/data/repository/unit_repository_impl.dart:59:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/inventory/presentation/cubit/add_product_cubit/add_product_cubit.dart:19:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/inventory/presentation/cubit/add_product_cubit/add_product_cubit.dart:31:5 • avoid_print
+warning • A value for optional parameter 'unitId' isn't ever given • lib/src/features/home/inventory/presentation/screens/add_product_screen.dart:41:20 • unused_element_parameter
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/src/features/home/inventory/presentation/screens/add_product_screen.dart:285:9 • deprecated_member_use
+   info • 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre • lib/src/features/home/inventory/presentation/screens/add_product_screen.dart:576:17 • deprecated_member_use
+   info • 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre • lib/src/features/home/inventory/presentation/screens/add_product_screen.dart:577:17 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/inventory/presentation/screens/add_product_screen.dart:593:39 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/inventory/presentation/screens/add_product_screen.dart:595:58 • deprecated_member_use
+   info • Unnecessary braces in a string interpolation • lib/src/features/home/inventory/presentation/screens/add_product_screen.dart:621:24 • unnecessary_brace_in_string_interps
+   info • Unnecessary braces in a string interpolation • lib/src/features/home/inventory/presentation/screens/add_product_screen.dart:626:54 • unnecessary_brace_in_string_interps
+   info • The 'if' statement could be replaced by a null-aware assignment • lib/src/features/home/inventory/presentation/screens/add_product_screen.dart:654:7 • prefer_conditional_assignment
+warning • Unused import: 'package:flutter_screenutil/flutter_screenutil.dart' • lib/src/features/home/inventory/presentation/screens/add_unit_screen.dart:4:8 • unused_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/inventory/presentation/screens/inventory_screen.dart:149:55 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/inventory/presentation/screens/inventory_screen.dart:150:51 • deprecated_member_use
+   info • Unnecessary use of multiple underscores • lib/src/features/home/inventory/presentation/screens/inventory_screen.dart:169:35 • unnecessary_underscores
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/inventory/presentation/screens/inventory_screen.dart:202:51 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/inventory/presentation/screens/inventory_screen.dart:283:49 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/inventory/presentation/screens/inventory_screen.dart:284:45 • deprecated_member_use
+   info • Unnecessary use of multiple underscores • lib/src/features/home/inventory/presentation/screens/inventory_screen.dart:304:29 • unnecessary_underscores
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/inventory/presentation/screens/inventory_screen.dart:351:47 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/inventory/presentation/screens/inventory_screen.dart:378:56 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/inventory/presentation/screens/inventory_screen.dart:601:7 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/inventory/presentation/screens/inventory_screen.dart:609:26 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/inventory/presentation/screens/inventory_screen.dart:664:26 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/inventory/presentation/screens/inventory_screen.dart:727:7 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/inventory/presentation/screens/inventory_screen.dart:736:7 • use_build_context_synchronously
+   info • The local variable '_a' starts with an underscore • lib/src/features/home/inventory/presentation/screens/product_detail_screen.dart:742:35 • no_leading_underscores_for_local_identifiers
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/src/features/home/inventory/presentation/screens/product_detail_screen.dart:950:7 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/more/presentation/screens/more_screen.dart:30:7 • use_build_context_synchronously
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/more/presentation/screens/more_screen.dart:71:45 • deprecated_member_use
+   info • Don't invoke 'print' in production code • lib/src/features/home/parties/data/repository/party_repository_impl.dart:16:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/parties/data/repository/party_repository_impl.dart:54:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/parties/domain/usecases/add_party_usecase.dart:17:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/parties/presentation/cubit/add_party_cubit/add_party_cubit.dart:20:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/parties/presentation/cubit/add_party_cubit/add_party_cubit.dart:24:5 • avoid_print
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/add_party_screen.dart:117:55 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/add_party_screen.dart:251:66 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/add_party_screen.dart:284:64 • deprecated_member_use
+   info • Don't invoke 'print' in production code • lib/src/features/home/parties/presentation/screens/add_party_screen.dart:523:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/parties/presentation/screens/add_party_screen.dart:526:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/home/parties/presentation/screens/add_party_screen.dart:529:7 • avoid_print
+   info • Unnecessary use of multiple underscores • lib/src/features/home/parties/presentation/screens/parties_screen.dart:184:41 • unnecessary_underscores
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/src/features/home/parties/presentation/screens/parties_screen.dart:195:27 • use_build_context_synchronously
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/parties_screen.dart:256:39 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/parties_screen.dart:258:49 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/parties_screen.dart:259:47 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/parties_screen.dart:303:36 • deprecated_member_use
+   info • Statements in an if should be enclosed in a block • lib/src/features/home/parties/presentation/screens/parties_screen.dart:390:9 • curly_braces_in_flow_control_structures
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/parties_screen.dart:445:42 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/parties_screen.dart:480:54 • deprecated_member_use
+warning • This default clause is covered by the previous cases • lib/src/features/home/parties/presentation/screens/parties_screen.dart:514:7 • unreachable_switch_default
+warning • This default clause is covered by the previous cases • lib/src/features/home/parties/presentation/screens/parties_screen.dart:528:7 • unreachable_switch_default
+warning • This default clause is covered by the previous cases • lib/src/features/home/parties/presentation/screens/parties_screen.dart:542:7 • unreachable_switch_default
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/parties_screen.dart:634:37 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/parties/presentation/screens/parties_screen.dart:734:7 • use_build_context_synchronously
+   info • Don't invoke 'print' in production code • lib/src/features/home/parties/presentation/screens/parties_screen.dart:785:5 • avoid_print
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/parties/presentation/screens/parties_screen.dart:786:26 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/parties/presentation/screens/parties_screen.dart:798:13 • use_build_context_synchronously
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/party_detail_screen.dart:241:42 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/party_detail_screen.dart:259:63 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/party_detail_screen.dart:297:63 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/party_detail_screen.dart:469:29 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/party_detail_screen.dart:469:57 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/party_detail_screen.dart:473:61 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/party_detail_screen.dart:504:37 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/party_detail_screen.dart:517:63 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/party_detail_screen.dart:652:59 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/party_detail_screen.dart:655:60 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/party_detail_screen.dart:699:39 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/party_detail_screen.dart:712:20 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/party_detail_screen.dart:764:32 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/party_detail_screen.dart:975:55 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/party_detail_screen.dart:978:56 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/parties/presentation/screens/party_detail_screen.dart:986:28 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/cash_bank_report_screen.dart:259:29 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/cash_bank_report_screen.dart:315:37 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/cheque_report_screen.dart:192:45 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/day_book_report_screen.dart:347:19 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/day_book_report_screen.dart:376:19 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/day_book_report_screen.dart:403:47 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/day_book_report_screen.dart:506:38 • deprecated_member_use
+   info • Unnecessary use of multiple underscores • lib/src/features/home/reports/presentation/screens/expense_category_report_screen.dart:254:31 • unnecessary_underscores
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/expense_category_report_screen.dart:342:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/expense_category_report_screen.dart:355:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/expense_category_report_screen.dart:369:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/outstanding_report_screen.dart:222:58 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/outstanding_report_screen.dart:281:58 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/outstanding_report_screen.dart:381:46 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/party_ledger_report_screen.dart:271:39 • deprecated_member_use
+   info • Unnecessary use of multiple underscores • lib/src/features/home/reports/presentation/screens/profit_loss_report_screen.dart:274:31 • unnecessary_underscores
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/profit_loss_report_screen.dart:366:22 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/profit_loss_report_screen.dart:376:33 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/profit_loss_report_screen.dart:383:35 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/profit_loss_report_screen.dart:411:26 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/profit_loss_report_screen.dart:490:22 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/profit_loss_report_screen.dart:492:41 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/reports_screen.dart:169:30 • deprecated_member_use
+   info • Statements in a for should be enclosed in a block • lib/src/features/home/reports/presentation/screens/sales_purchase_report_screen.dart:80:26 • curly_braces_in_flow_control_structures
+   info • Statements in a for should be enclosed in a block • lib/src/features/home/reports/presentation/screens/sales_purchase_report_screen.dart:83:30 • curly_braces_in_flow_control_structures
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/sales_purchase_report_screen.dart:233:24 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/stock_report_screen.dart:113:63 • deprecated_member_use
+   info • The private field _startDate could be 'final' • lib/src/features/home/reports/presentation/screens/tax_report_screen.dart:22:12 • prefer_final_fields
+   info • The private field _endDate could be 'final' • lib/src/features/home/reports/presentation/screens/tax_report_screen.dart:23:12 • prefer_final_fields
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/tax_report_screen.dart:196:43 • deprecated_member_use
+   info • Unnecessary use of multiple underscores • lib/src/features/home/reports/presentation/screens/transaction_summary_report_screen.dart:378:31 • unnecessary_underscores
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/transaction_summary_report_screen.dart:473:22 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/transaction_summary_report_screen.dart:486:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/transaction_summary_report_screen.dart:526:40 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/transaction_summary_report_screen.dart:535:46 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/transaction_summary_report_screen.dart:597:28 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/reports/presentation/screens/transaction_summary_report_screen.dart:646:22 • deprecated_member_use
+   info • Angle brackets will be interpreted as HTML • lib/src/features/home/transactions/data/repository/transaction_repository_impl.dart:970:62 • unintended_html_in_doc_comment
+   info • The imported package 'collection' isn't a dependency of the importing package • lib/src/features/home/transactions/presentation/screens/add_expense_screen.dart:5:8 • depend_on_referenced_packages
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/transactions/presentation/screens/add_expense_screen.dart:770:30 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/transactions/presentation/screens/add_expense_screen.dart:970:42 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/transactions/presentation/screens/add_expense_screen.dart:1295:27 • use_build_context_synchronously
+   info • The imported package 'collection' isn't a dependency of the importing package • lib/src/features/home/transactions/presentation/screens/add_payment_in_screen.dart:5:8 • depend_on_referenced_packages
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/transactions/presentation/screens/add_payment_in_screen.dart:455:30 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/transactions/presentation/screens/add_payment_in_screen.dart:570:42 • use_build_context_synchronously
+   info • The imported package 'collection' isn't a dependency of the importing package • lib/src/features/home/transactions/presentation/screens/add_payment_out_screen.dart:5:8 • depend_on_referenced_packages
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/transactions/presentation/screens/add_payment_out_screen.dart:466:30 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/transactions/presentation/screens/add_payment_out_screen.dart:550:42 • use_build_context_synchronously
+   info • The imported package 'collection' isn't a dependency of the importing package • lib/src/features/home/transactions/presentation/screens/add_purchase_return_screen.dart:5:8 • depend_on_referenced_packages
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/add_purchase_return_screen.dart:324:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/add_purchase_return_screen.dart:325:53 • deprecated_member_use
+warning • The declaration '_dueAmount' isn't referenced • lib/src/features/home/transactions/presentation/screens/add_purchase_return_screen.dart:710:14 • unused_element
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre • lib/src/features/home/transactions/presentation/screens/add_purchase_return_screen.dart:843:15 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/transactions/presentation/screens/add_purchase_return_screen.dart:1029:30 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/transactions/presentation/screens/add_purchase_return_screen.dart:1113:42 • use_build_context_synchronously
+warning • The value of the field '_showUnitError' isn't used • lib/src/features/home/transactions/presentation/screens/add_purchase_return_screen.dart:1698:8 • unused_field
+   info • The imported package 'collection' isn't a dependency of the importing package • lib/src/features/home/transactions/presentation/screens/add_purchase_screen.dart:5:8 • depend_on_referenced_packages
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/add_purchase_screen.dart:325:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/add_purchase_screen.dart:326:53 • deprecated_member_use
+warning • The declaration '_dueAmount' isn't referenced • lib/src/features/home/transactions/presentation/screens/add_purchase_screen.dart:739:14 • unused_element
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre • lib/src/features/home/transactions/presentation/screens/add_purchase_screen.dart:872:15 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/transactions/presentation/screens/add_purchase_screen.dart:1058:30 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/transactions/presentation/screens/add_purchase_screen.dart:1142:42 • use_build_context_synchronously
+warning • The value of the field '_showUnitError' isn't used • lib/src/features/home/transactions/presentation/screens/add_purchase_screen.dart:1782:8 • unused_field
+   info • The imported package 'collection' isn't a dependency of the importing package • lib/src/features/home/transactions/presentation/screens/add_sale_screen.dart:5:8 • depend_on_referenced_packages
+warning • Unused import: 'package:ledgify/src/features/bank/presentation/cubit/bank_cubit/bank_state.dart' • lib/src/features/home/transactions/presentation/screens/add_sale_screen.dart:23:8 • unused_import
+warning • Unused import: 'package:ledgify/src/features/wallet/presentation/cubit/wallet_cubit/wallet_state.dart' • lib/src/features/home/transactions/presentation/screens/add_sale_screen.dart:34:8 • unused_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/add_sale_screen.dart:324:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/add_sale_screen.dart:325:53 • deprecated_member_use
+warning • The declaration '_dueAmount' isn't referenced • lib/src/features/home/transactions/presentation/screens/add_sale_screen.dart:707:14 • unused_element
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre • lib/src/features/home/transactions/presentation/screens/add_sale_screen.dart:840:15 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/transactions/presentation/screens/add_sale_screen.dart:1026:30 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/transactions/presentation/screens/add_sale_screen.dart:1110:42 • use_build_context_synchronously
+warning • The value of the field '_showUnitError' isn't used • lib/src/features/home/transactions/presentation/screens/add_sale_screen.dart:1691:8 • unused_field
+   info • The imported package 'collection' isn't a dependency of the importing package • lib/src/features/home/transactions/presentation/screens/add_sales_return_screen.dart:5:8 • depend_on_referenced_packages
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/add_sales_return_screen.dart:323:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/add_sales_return_screen.dart:324:53 • deprecated_member_use
+warning • The declaration '_dueAmount' isn't referenced • lib/src/features/home/transactions/presentation/screens/add_sales_return_screen.dart:740:14 • unused_element
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre • lib/src/features/home/transactions/presentation/screens/add_sales_return_screen.dart:873:15 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/transactions/presentation/screens/add_sales_return_screen.dart:1059:30 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/home/transactions/presentation/screens/add_sales_return_screen.dart:1143:42 • use_build_context_synchronously
+warning • The value of the field '_showUnitError' isn't used • lib/src/features/home/transactions/presentation/screens/add_sales_return_screen.dart:1785:8 • unused_field
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/internal_transfer_screen.dart:337:38 • deprecated_member_use
+   info • 'WillPopScope' is deprecated and shouldn't be used. Use PopScope instead. The Android predictive back feature will not work with WillPopScope. This feature was deprecated after v3.12.0-1.0.pre • lib/src/features/home/transactions/presentation/screens/quick_pos_screen.dart:140:12 • deprecated_member_use
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre • lib/src/features/home/transactions/presentation/screens/quick_pos_screen.dart:280:17 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/quick_pos_screen.dart:319:42 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/quick_pos_screen.dart:701:33 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/quick_pos_screen.dart:1204:48 • deprecated_member_use
+   info • The local variable '_a' starts with an underscore • lib/src/features/home/transactions/presentation/screens/transaction_detail_screen.dart:314:35 • no_leading_underscores_for_local_identifiers
+   info • Unnecessary use of multiple underscores • lib/src/features/home/transactions/presentation/screens/transactions_screen.dart:165:41 • unnecessary_underscores
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/transactions_screen.dart:212:59 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/transactions_screen.dart:237:48 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/transactions_screen.dart:327:68 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/transactions_screen.dart:341:70 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/transactions_screen.dart:561:47 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/transactions_screen.dart:562:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/transactions_screen.dart:578:49 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/transactions_screen.dart:579:45 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/screens/transactions_screen.dart:676:52 • deprecated_member_use
+   info • Unnecessary use of 'toList' in a spread • lib/src/features/home/transactions/presentation/screens/transactions_screen.dart:725:24 • unnecessary_to_list_in_spreads
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/widgets/active_filter_bar.dart:19:37 • deprecated_member_use
+   info • The imported package 'collection' isn't a dependency of the importing package • lib/src/features/home/transactions/presentation/widgets/transaction_filter_sheet.dart:4:8 • depend_on_referenced_packages
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/widgets/transaction_filter_sheet.dart:191:48 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/widgets/transaction_filter_sheet.dart:226:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/widgets/transaction_filter_sheet.dart:265:56 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/src/features/home/transactions/presentation/widgets/transaction_filter_sheet.dart:309:56 • deprecated_member_use
+   info • Unnecessary use of multiple underscores • lib/src/features/home/transactions/presentation/widgets/transaction_filter_sheet.dart:597:47 • unnecessary_underscores
+warning • Unused import: 'package:ledgify/src/core/utils/session_manager.dart' • lib/src/features/profile_setup/data/source/profile_setup_remote_source.dart:4:8 • unused_import
+warning • Unused import: 'package:sqflite/sqflite.dart' • lib/src/features/profile_setup/data/source/profile_setup_remote_source.dart:9:8 • unused_import
+warning • Unused import: 'package:ledgify/src/features/profile_setup/domain/entities/params/profile_setup_params.dart' • lib/src/features/profile_setup/presentation/cubit/get_all_organizations_cubit/get_all_organizations_cubit.dart:6:8 • unused_import
+warning • Unused import: 'package:ledgify/src/features/profile_setup/domain/entities/usecase/profile_setup_usecase.dart' • lib/src/features/profile_setup/presentation/cubit/get_all_organizations_cubit/get_all_organizations_cubit.dart:8:8 • unused_import
+   info • The import of 'package:auto_route/annotations.dart' is unnecessary because all of the used elements are also provided by the import of 'package:auto_route/auto_route.dart' • lib/src/features/profile_setup/presentation/screens/profile_setup_screen.dart:1:8 • unnecessary_import
+warning • Unused import: 'package:flutter_screenutil/flutter_screenutil.dart' • lib/src/features/profile_setup/presentation/screens/profile_setup_screen.dart:5:8 • unused_import
+warning • Unused import: 'package:ledgify/src/features/auth/data/model/auth_response/auth_response.dart' • lib/src/features/profile_setup/presentation/screens/profile_setup_screen.dart:19:8 • unused_import
+   info • Don't invoke 'print' in production code • lib/src/features/profile_setup/presentation/screens/profile_setup_screen.dart:71:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/profile_setup/presentation/screens/profile_setup_screen.dart:133:13 • avoid_print
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/profile_setup/presentation/screens/profile_setup_screen.dart:151:13 • use_build_context_synchronously
+   info • Don't invoke 'print' in production code • lib/src/features/profile_setup/presentation/screens/profile_setup_screen.dart:242:15 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/profile_setup/presentation/screens/profile_setup_screen.dart:283:15 • avoid_print
+   info • The import of 'package:auto_route/annotations.dart' is unnecessary because all of the used elements are also provided by the import of 'package:auto_route/auto_route.dart' • lib/src/features/profile_setup/presentation/screens/select_company_screen.dart:1:8 • unnecessary_import
+warning • Unused import: 'package:ledgify/src/core/extensions/text_style_extension.dart' • lib/src/features/profile_setup/presentation/screens/select_company_screen.dart:8:8 • unused_import
+   info • Redundant initialization to 'null' • lib/src/features/profile_setup/presentation/screens/select_company_screen.dart:43:17 • avoid_init_to_null
+   info • Unnecessary use of 'toList' in a spread • lib/src/features/profile_setup/presentation/screens/select_company_screen.dart:146:26 • unnecessary_to_list_in_spreads
+   info • Don't invoke 'print' in production code • lib/src/features/profile_setup/presentation/screens/select_company_screen.dart:162:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/profile_setup/presentation/screens/select_company_screen.dart:207:19 • avoid_print
+   info • Unnecessary use of string interpolation • lib/src/features/profile_setup/presentation/screens/select_company_screen.dart:207:25 • unnecessary_string_interpolations
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/src/features/profile_setup/presentation/screens/select_company_screen.dart:251:21 • use_build_context_synchronously
+   info • Don't invoke 'print' in production code • lib/src/features/sync/data/repositories/sync_repository_impl.dart:203:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/sync/presentation/service/sync_service.dart:19:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/sync/presentation/service/sync_service.dart:27:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/sync/presentation/service/sync_service.dart:33:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/sync/presentation/service/sync_service.dart:44:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/sync/presentation/service/sync_service.dart:58:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/sync/presentation/service/sync_service.dart:62:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/sync/presentation/service/sync_service.dart:65:20 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/sync/presentation/service/sync_service.dart:66:16 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/sync/presentation/service/sync_service.dart:69:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/src/features/sync/presentation/service/sync_service.dart:74:7 • avoid_print
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/wallet/presentation/screens/add_wallet_screen.dart:71:7 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/wallet/presentation/screens/add_wallet_screen.dart:84:5 • use_build_context_synchronously
+   info • Unnecessary use of multiple underscores • lib/src/features/wallet/presentation/screens/wallet_detail_screen.dart:306:29 • unnecessary_underscores
+   info • Unnecessary use of multiple underscores • lib/src/features/wallet/presentation/screens/wallet_screen.dart:112:35 • unnecessary_underscores
+   info • Don't use 'BuildContext's across async gaps • lib/src/features/wallet/presentation/screens/wallet_screen.dart:255:25 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/src/features/wallet/presentation/screens/wallet_screen.dart:257:27 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check • lib/src/features/wallet/presentation/screens/wallet_screen.dart:260:7 • use_build_context_synchronously
+warning • The dev dependency on internet_connection_checker is unnecessary because there is also a normal dependency on that package • pubspec.yaml:93:3 • unnecessary_dev_dependency
+warning • The dev dependency on change_package_name is unnecessary because there is also a normal dependency on that package • pubspec.yaml:100:3 • unnecessary_dev_dependency
+warning • The dev dependency on syncfusion_flutter_charts is unnecessary because there is also a normal dependency on that package • pubspec.yaml:102:3 • unnecessary_dev_dependency
+

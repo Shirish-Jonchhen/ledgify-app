@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "261861260341",
+    "project_id": "ebiztrack-1457a",
+    "storage_bucket": "ebiztrack-1457a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:261861260341:android:3aba5743321ecdd970c57c",
+        "android_client_info": {
+          "package_name": "com.example.e_biz_track_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXBXOA_zFADmo8sn-a3oiSaFx3fOH8PCM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,680 @@
+{
+  "@@locale": "en",
+  "appName": "Ledgify",
+  "dashboard": "Dashboard",
+  "cashFlow": "Cash Flow",
+  "analytics": "Analytics",
+  "monthly": "Monthly",
+  "recentTransactions": "Recent Transactions",
+  "viewAll": "View All",
+  "noRecentTransactions": "No recent transactions found",
+  "quickActions": "Quick Actions",
+  "deposit": "Deposit",
+  "transfer": "Transfer",
+  "growthThisMonth": "{percent}% growth this month",
+  "@growthThisMonth": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "parties": "Parties",
+  "transactions": "Transactions",
+  "inventory": "Inventory",
+  "more": "More",
+  "transactionDetail": "Transaction Detail",
+  "totalBalance": "Total Balance",
+  "toReceive": "To Receive",
+  "toPay": "To Pay",
+  "settled": "Settled",
+  "search": "Search",
+  "date": "Date",
+  "balance": "Balance",
+  "noTransactions": "No transactions found",
+  "addReceiveIn": "Add Receive In",
+  "addPayout": "Add Payout",
+  "addSale": "Add Sale",
+  "addPurchase": "Add Purchase",
+  "addExpense": "Add Expense",
+  "quickEntry": "Quick Entry",
+  "quickPos": "Quick POS",
+  "sales": "Sales",
+  "purchase": "Purchase",
+  "expenses": "Expenses",
+  "salesReturn": "Sales Return",
+  "purchaseReturn": "Purchase Return",
+  "totalBill": "Total Bill",
+  "paidAmount": "Paid Amount",
+  "pendingBalance": "Pending Balance",
+  "grandTotal": "Grand Total",
+  "subtotal": "Subtotal",
+  "financialBreakdown": "Financial Breakdown",
+  "productDiscounts": "Product Discounts",
+  "overallDiscount": "Overall Discount",
+  "vatTax": "VAT / Tax",
+  "additionalCharges": "Additional Charges",
+  "paymentMethod": "Payment Method",
+  "transactionId": "Transaction ID",
+  "itemsProducts": "Items / Products",
+  "partyCustomer": "Party / Customer",
+  "unknownProduct": "Unknown Product",
+  "editParty": "Edit Party",
+  "addParty": "Add Party",
+  "partyName": "Party Name",
+  "phoneNumber": "Phone Number",
+  "saving": "Saving...",
+  "updating": "Updating...",
+  "updateParty": "Update Party",
+  "saveParty": "Save Party",
+  "address": "Address",
+  "taxInfo": "Tax Info",
+  "openingBalance": "Opening Balance",
+  "youGive": "You Give",
+  "youGet": "You Get",
+  "invalidPhone": "Please enter a valid phone number",
+  "invalidName": "Please enter a party name",
+  "invalidBalance": "Please enter a valid balance",
+  "editProduct": "Edit Product",
+  "productName": "Product Name",
+  "updateProduct": "Update Product",
+  "saveProduct": "Save Product",
+  "openingStock": "Opening Stock",
+  "goods": "Goods",
+  "service": "Service",
+  "productType": "Product Type",
+  "primaryUnit": "Primary Unit",
+  "unitName": "Unit Name",
+  "shortName": "Short Name",
+  "saveUnit": "Save Unit",
+  "general": "General",
+  "required": "Required",
+  "completeFields": "Please complete all fields",
+  "deleteParty": "Delete Party",
+  "deletePartyConfirm": "Are you sure you want to delete {name}?",
+  "@deletePartyConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "selectUnit": "Select Unit",
+  "setAnotherPrimaryUnitBeforeDeleting": "Set another primary unit before deleting",
+  "removeUnit": "Remove Unit",
+  "enterValidFactor": "Please enter a valid factor",
+  "invalidAmount": "Invalid amount",
+  "mustBeGreaterThanOrEqualToZero": "Amount must be greater than or equal to zero",
+  "creditInfo": "Credit Info",
+  "additionalInfo": "Additional Info",
+  "stockOverview": "Stock Overview",
+  "goodMorning": "Good Morning",
+  "goodAfternoon": "Good Afternoon",
+  "goodEvening": "Good Evening",
+  "switchOrganization": "Switch Organization",
+  "notAvailable": "Not Available",
+  "addNewOrganization": "Add New Organization",
+  "addOrganization": "Add Organization",
+  "organizationName": "Organization Name",
+  "phoneNumberOptional": "Phone Number (Optional)",
+  "nameRequired": "Organization name is required",
+  "orgCreatedSuccess": "Organization \"{name}\" created successfully",
+  "@orgCreatedSuccess": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "failedCreateOrg": "Failed to create organization",
+  "switchedTo": "Switched to {name}",
+  "@switchedTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "syncing": "Syncing content...",
+  "syncedAt": "Synced at {time}",
+  "@syncedAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "syncFailed": "Sync failed",
+  "unableToLoadDashboard": "Unable to load dashboard data",
+  "actionNotImplemented": "Action '{action}' not yet implemented",
+  "@actionNotImplemented": {
+    "placeholders": {
+      "action": {
+        "type": "String"
+      }
+    }
+  },
+  "settings": "Settings",
+  "profile": "Profile",
+  "logout": "Logout",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "save": "Save",
+  "edit": "Edit",
+  "add": "Add",
+  "retry": "Retry",
+  "noInternet": "No internet connection",
+  "serverError": "Server Error",
+  "myAccount": "My Account",
+  "personal": "Personal",
+  "management": "Management",
+  "staffs": "Staffs",
+  "darkExperience": "Dark & sleek experience",
+  "lightExperience": "Bright & clear experience",
+  "organizationAccount": "Organization Account",
+  "appearance": "Appearance",
+  "darkMode": "Dark Mode",
+  "lightMode": "Light Mode",
+  "language": "Language",
+  "change": "Change",
+  "loggingOut": "Logging out...",
+  "selectLanguage": "Select Language",
+  "takePhoto": "Take Photo",
+  "chooseFromGallery": "Choose from Gallery",
+  "removePhoto": "Remove Photo",
+  "editName": "Edit Name",
+  "fullName": "Full Name",
+  "userDataNotFound": "User data not found",
+  "nameCannotBeEmpty": "Name cannot be empty",
+  "nameUpdatedSuccessfully": "Name updated successfully",
+  "failedToUpdateName": "Failed to update name",
+  "profilePhotoUpdatedSuccessfully": "Profile photo updated successfully",
+  "failedToUpdateProfilePhoto": "Failed to update profile photo",
+  "verifiedAt": "Verified At",
+  "editOrganizationName": "Edit Organization Name",
+  "enterName": "Enter name",
+  "editContactNumber": "Edit Contact Number",
+  "enterPhoneNumber": "Enter phone number",
+  "updatedSuccessfully": "Updated successfully",
+  "failedToUpdate": "Failed to update",
+  "organizationNotFound": "Organization not found",
+  "contact": "Contact",
+  "viewReport": "View Report",
+  "transactionHistory": "Transaction History",
+  "status": "Status",
+  "call": "Call",
+  "message": "Message",
+  "whatsApp": "WhatsApp",
+  "addSalesReturn": "Add Sales Return",
+  "addPurchaseReturn": "Add Purchase Return",
+  "paymentMode": "Payment Mode",
+  "cash": "Cash",
+  "cheque": "Cheque",
+  "chequeNumber": "Cheque Number",
+  "issueDate": "Issue Date",
+  "dueDate": "Due Date",
+  "remarks": "Remarks",
+  "applyVat": "Apply VAT",
+  "partialPayment": "Partial Payment",
+  "selectParty": "Select Party",
+  "searchItems": "Search items...",
+  "addItem": "Add Item",
+  "lineItem": "Line Item",
+  "qty": "Qty",
+  "unit": "Unit",
+  "rate": "Rate",
+  "totalAmount": "Total Amount",
+  "downloadStatement": "Download Statement",
+  "addTransaction": "Add Transaction",
+  "tapToAddItem": "+ Tap to add item",
+  "remarksOptional": "Remarks (Optional)",
+  "addRemarksHint": "Add any notes or remarks...",
+  "selectBank": "Select bank",
+  "selectWallet": "Select wallet",
+  "noResults": "No results",
+  "appliedTax": "Applied Tax",
+  "discountAmt": "Discount (Amt)",
+  "discountPercent": "Discount (%)",
+  "total": "Total",
+  "item": "Item",
+  "selectProduct": "Select product",
+  "enterQty": "Enter quantity",
+  "enterRate": "Enter rate",
+  "enterDiscount": "Enter discount",
+  "saveSale": "Save Sale",
+  "savePurchase": "Save Purchase",
+  "saveExpense": "Save Expense",
+  "receiveIn": "Receive In",
+  "payOut": "Pay Out",
+  "saveReceipt": "Save Receipt",
+  "savePayment": "Save Payment",
+  "amount": "Amount",
+  "payingBank": "Paying Bank",
+  "payingWallet": "Paying Wallet",
+  "issuedFromBank": "Issued From Bank",
+  "expenseSavedSuccess": "Expense saved successfully",
+  "errorSavingExpense": "Error saving expense",
+  "insufficientBalance": "Insufficient balance. Available: Rs. {amount}",
+  "insufficientBalanceCheque": "Insufficient balance for cheque. Available: Rs. {amount}",
+  "autoTax": "Auto tax: Rs. {amount}",
+  "partyIsRequired": "Party is required",
+  "noBanks": "No banks available",
+  "noWallets": "No wallets available",
+  "unknownParty": "Unknown Party",
+  "inclCharges": "Incl. Charges: Rs. {amount}",
+  "@inclCharges": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "pending": "Pending",
+  "remaining": "Remaining",
+  "adjustFilters": "Try adjusting your filters",
+  "unableToLoadTransactions": "Unable to load transactions",
+  "tryAgain": "Try Again",
+  "deleteTransaction": "Delete Transaction",
+  "deleteConfirm": "Delete {type}? This cannot be undone.",
+  "@deleteConfirm": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "deletedSuccess": "{type} deleted",
+  "@deletedSuccess": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "noInternet": "No internet connection",
+  "transactionStatement": "Transaction Statement",
+  "generated": "Generated",
+  "credit": "Credit",
+  "debit": "Debit",
+  "payment": "Payment",
+  "type": "Type",
+  "serviceCharge": "Service Charge",
+  "addParty": "Add Party",
+  "noPartiesFound": "No parties found",
+  "noPartiesMatch": "No parties match your search",
+  "sort": "Sort",
+  "all": "All",
+  "nameAZ": "Name (A-Z)",
+  "nameZA": "Name (Z-A)",
+  "balanceLowHigh": "Balance (Low to High)",
+  "balanceHighLow": "Balance (High to Low)",
+  "latest": "Latest",
+  "unableToLoadParties": "Unable to load parties",
+  "searchParties": "Search parties...",
+  "sortPartiesBy": "Sort Parties By",
+  "latestAdded": "Latest Added",
+  "products": "Products",
+  "units": "Units",
+  "addProduct": "Add Product",
+  "addUnit": "Add Unit",
+  "noUnitsYet": "No units yet",
+  "noProductsYet": "No products yet",
+  "searchProducts": "Search products...",
+  "stock": "Stock",
+  "price": "Price",
+  "deleteProduct": "Delete Product",
+  "deleteProductConfirm": "Delete Product \"{name}\"? This cannot be undone.",
+  "@deleteProductConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteUnit": "Delete Unit",
+  "deleteUnitConfirm": "Delete Unit \"{name}\"? This cannot be undone.",
+  "@deleteUnitConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "unableToLoadProducts": "Unable to load products",
+  "unableToLoadUnits": "Unable to load units",
+  "costPrice": "Cost Price",
+  "sellingPrice": "Selling Price",
+  "inStock": "In Stock",
+  "failedLoadBanks": "Failed to load banks",
+  "noBanksAvailable": "No banks available",
+  "accountNameNotSet": "Account name not set",
+  "accountNumberNotSet": "Account number not set",
+  "balanceLabel": "Balance: Rs. {amount}",
+  "@balanceLabel": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "openingLabel": "Opening: Rs. {amount}",
+  "@openingLabel": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteBank": "Delete Bank",
+  "deleteBankConfirm": "Delete Bank \"{name}\"? This cannot be undone.",
+  "@deleteBankConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "failedLoadWallets": "Failed to load wallets",
+  "noWalletsAvailable": "No wallets available",
+  "cashInHand": "Cash in Hand",
+  "deleteWallet": "Delete Wallet",
+  "deleteWalletConfirm": "Delete Wallet \"{name}\"? This cannot be undone.",
+  "@deleteWalletConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "bank": "Bank",
+  "wallet": "Wallet",
+  "banks": "Banks",
+  "wallets": "Wallets",
+  "cheques": "Cheques",
+  "received": "Received",
+  "issued": "Issued",
+  "noChequesFound": "No cheques found",
+  "cleared": "Cleared",
+  "deposited": "Deposited",
+  "bounced": "Bounced",
+  "cancelled": "Cancelled",
+  "chequeNo": "No: {number}",
+  "@chequeNo": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "toBank": "To Bank",
+  "fromBank": "From Bank",
+  "notLinked": "Not Linked",
+  "deposit": "Deposit",
+  "cashOut": "Cash Out",
+  "withdrawClear": "Withdraw/Clear",
+  "selectBankDeposit": "Select Bank for Deposit",
+  "noBanksDeposit": "No banks available for deposit.",
+  "chequeDepositSuccess": "Cheque deposited to bank successfully.",
+  "chequeCashOutSuccess": "Cheque cashed out successfully.",
+  "chequeClearSuccess": "Cheque cleared successfully.",
+  "bankDetail": "Bank Detail",
+  "downloadStatement": "Download Statement",
+  "bankStatementTransactions": "Bank Statements & Transactions",
+  "currentBalance": "Current Balance",
+  "noBankTransactions": "No bank transactions found",
+  "failedLoadBankStatements": "Unable to load bank statements",
+  "bankAccountStatement": "Bank Account Statement",
+  "generated": "Generated",
+  "noTransactionsFound": "No transactions found.",
+  "credit": "Credit",
+  "debit": "Debit",
+  "payment": "Payment",
+  "walletDetail": "Wallet Detail",
+  "walletTransactions": "Wallet Transactions",
+  "systemWallet": "SYSTEM WALLET",
+  "noWalletTransactions": "No wallet transactions found",
+  "failedLoadWalletTransactions": "Unable to load wallet transactions",
+  "walletStatement": "Wallet Statement",
+  "productDetail": "Product Detail",
+  "pricing": "Pricing",
+  "profitMargin": "Profit Margin",
+  "lossMargin": "Loss Margin",
+  "stockInformation": "Stock Information",
+  "stockValue": "Stock Value",
+  "lowStockAlert": "Low stock alert - Consider restocking",
+  "outOfStock": "Out of stock",
+  "unitWisePricing": "Unit-wise Pricing",
+  "factor": "Factor",
+  "primary": "PRIMARY",
+  "createdAt": "Created At",
+  "updatedAt": "Updated At",
+  "somethingWentWrong": "Something went wrong",
+  "failedToDelete": "Failed to delete",
+  "numUnits": "{count, plural, =1{1 unit} other{{count} units}}",
+  "@numUnits": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cost": "Cost",
+  "selling": "Selling",
+  "reports": "Reports",
+  "financialReports": "Financial Reports",
+  "salesInventory": "Sales & Inventory",
+  "bankingOthers": "Banking & Others",
+  "transactionSummary": "Transaction Summary",
+  "transactionSummaryDesc": "Overview of all transaction types",
+  "profitLoss": "Profit & Loss",
+  "profitLossDesc": "Revenue vs expenditure breakdown",
+  "partyLedger": "Party Ledger",
+  "partyLedgerDesc": "Detailed statement for a specific party",
+  "taxReport": "Tax Report",
+  "taxReportDesc": "Summary of VAT collected and paid",
+  "salesPurchase": "Sales & Purchase",
+  "salesPurchaseDesc": "Detailed list of sales and purchases",
+  "stockReport": "Stock Report",
+  "stockReportDesc": "Current inventory status and value",
+  "cashBankBook": "Cash & Bank Book",
+  "cashBankBookDesc": "Detailed account movements",
+  "outstandingReport": "Outstanding Report",
+  "outstandingReportDesc": "Receivables & payables summary",
+  "chequeReport": "Cheque Report",
+  "chequeReportDesc": "Tracking of all cheques and statuses",
+  "dayBook": "Day Book",
+  "dayBookDesc": "All transactions for a selected date",
+  "expenseCategory": "Expense by Category",
+  "expenseCategoryDesc": "Spending breakdown by categories",
+  "remainingToPay": "To Pay",
+  "remainingToReceive": "To Receive",
+  "attachmentLabel": "Attachment (Receipt/Bill)",
+  "takePhoto": "Take Photo",
+  "chooseFromGallery": "Choose from Gallery",
+  "tapToAddImage": "Tap to add image",
+  "failedToPickImage": "Failed to pick image",
+  "system": "System",
+  "receivingBank": "Receiving Bank",
+  "receivingWallet": "Receiving Wallet",
+  "searchOrAddNew": "Search or add new...",
+  "failedToAddParty": "Failed to add party",
+  "amountMustBeGreaterThanZero": "Amount must be greater than 0",
+  "chooseIssuedBank": "Choose issued bank",
+  "enterChequeNumber": "Enter cheque number",
+  "paidAmountFull": "Paid amount: Rs. {amount} (full)",
+  "@paidAmountFull": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "paidRemainingMustEqualTotal": "Paid + remaining must equal total amount.",
+  "addAtLeastOneItem": "Add at least one item",
+  "paidAmountCannotExceedTotal": "Paid amount cannot exceed total",
+  "salesReturnSaved": "Sales return saved",
+  "saveSalesReturn": "Save Sales Return",
+  "failedToSaveSale": "Failed to save sale",
+  "totalAfterDiscount": "Total after discount",
+  "completeAllFields": "Complete all fields",
+  "discountMustBeBetween": "Discount must be between 0 and {max}",
+  "@discountMustBeBetween": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "defaultPrice": "Default price: Rs. {amount}",
+  "@defaultPrice": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "quantity": "Quantity",
+  "addProduct": "Add product",
+  "updateProduct": "Update product",
+  "addTransaction": "Add transaction",
+  "today": "Today",
+  "thisWeek": "This Week",
+  "thisMonth": "This Month",
+  "lastMonth": "Last Month",
+  "thisQuarter": "This Quarter",
+  "thisYear": "This Year",
+  "custom": "Custom",
+  "moneyInCredits": "MONEY IN (Credits)",
+  "moneyOutDebits": "MONEY OUT (Debits)",
+  "paymentIn": "Payment In",
+  "paymentOut": "Payment Out",
+  "purchaseReturns": "Purchase Returns",
+  "salesReturns": "Sales Returns",
+  "purchases": "Purchases",
+  "totalInflow": "Total Inflow",
+  "totalOutflow": "Total Outflow",
+  "netSurplus": "Net Surplus",
+  "netDeficit": "Net Deficit",
+  "inflow": "Inflow",
+  "outflow": "Outflow",
+  "nTransactions": "{count} transactions",
+  "@nTransactions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "nParties": "{count} parties",
+  "@nParties": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "nCategories": "{count} categories",
+  "@nCategories": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "nItems": "{count} Items",
+  "@nItems": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "revenue": "Revenue",
+  "expenditure": "Expenditure",
+  "grossIncome": "Gross Income",
+  "totalExpenditure": "Total Expenditure",
+  "netProfit": "Net Profit",
+  "netLoss": "Net Loss",
+  "selectPartyToViewLedger": "Select a party to view ledger",
+  "noTransactionsFound": "No transactions found",
+  "opening": "Opening",
+  "closing": "Closing",
+  "from": "From",
+  "to": "To",
+  "taxCollected": "Tax Collected",
+  "taxPaid": "Tax Paid",
+  "netPayable": "Net Payable",
+  "totalCount": "Total Count: {count}",
+  "@totalCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "totalAmountLabel": "Total Amount: Rs. {amount}",
+  "@totalAmountLabel": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "mode": "Mode",
+  "totalValue": "Total Value",
+  "lowStock": "Low Stock",
+  "cost": "Cost",
+  "units": "Units",
+  "val": "Val",
+  "selectAccount": "Select Account",
+  "noAccountsFound": "No accounts found",
+  "noRecordsFound": "No records found",
+  "bal": "Bal",
+  "noReceivables": "No receivables",
+  "noPayables": "No payables",
+  "totalCheques": "Total Cheques",
+  "pendingVal": "Pending Val",
+  "noChequesFoundReport": "No cheques found",
+  "out": "Out",
+  "in_": "In",
+  "due": "Due",
+  "no_": "No",
+  "noTransactionsOnThisDay": "No transactions on this day",
+  "totalExpenses": "Total Expenses",
+  "distribution": "Distribution",
+  "breakdown": "BREAKDOWN",
+  "noExpensesRecorded": "No expenses recorded",
+  "net": "Net",
+  "selectOption": "Select Option",
+  "searchEllipsis": "Search...",
+  "noResultsFound": "No results found",
+  "filterTransactions": "Filter Transactions",
+  "resetAll": "Reset All",
+  "transactionTypes": "Transaction Types",
+  "paymentMethod": "Payment Method",
+  "paymentStatus": "Payment Status",
+  "dateRange": "Date Range",
+  "party": "Party",
+  "amountRange": "Amount Range",
+  "general": "General",
+  "banks": "Banks",
+  "wallets": "Wallets",
+  "noBanksFound": "No banks found",
+  "noWalletsFound": "No wallets found",
+  "fullyPaid": "Fully Paid",
+  "yesterday": "Yesterday",
+  "select": "Select",
+  "targetParty": "Target Party",
+  "loading": "Loading...",
+  "errorLoading": "Error loading",
+  "minAmount": "Min Amount",
+  "maxAmount": "Max Amount",
+  "cancel": "Cancel",
+  "applyFilters": "Apply Filters",
+  "filtersAreActive": "Filters are active",
+  "clearAll": "Clear All",
+  "sale": "Sale",
+  "purchase": "Purchase",
+  "receiveIn": "Receive In",
+  "payout": "Payout"
+}
