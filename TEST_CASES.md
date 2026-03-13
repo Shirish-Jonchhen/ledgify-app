@@ -184,3 +184,29 @@ This document outlines the end-to-end test cases for the **Ledgify** application
 - **TC-BOUND-04: Zero Price Entry**
   - **Steps**: Add Sale with Item Sale Price = 0.
   - **Expected**: Warning "Price cannot be zero"; prevents save.
+
+---
+
+## 10. Background Processes & Notifications
+### 10.1 Low Stock Alerts
+- **TC-NOTIF-01: Low Stock Threshold Hit (Foreground)**
+  - **Steps**: Perform a sale that reduces item stock below its `low_stock_limit`.
+  - **Expected**: A local notification "Low Stock Alert!" is immediately triggered and displayed while the app is open.
+- **TC-NOTIF-02: Low Stock Alert Persistence**
+  - **Steps**: Check device notification tray after TC-NOTIF-01.
+  - **Expected**: Notification remains in the tray until dismissed or tapped.
+- **TC-NOTIF-03: Multiple Low Stock Alerts**
+  - **Steps**: Perform sales for two different items, both falling below threshold simultaneously.
+  - **Expected**: Two separate notifications are issued, or one stacked notification depending on OS behavior.
+
+### 10.2 Cheque Due Reminders
+- **TC-NOTIF-04: Schedule Cheque Reminder (Sale)**
+  - **Steps**: Record a Sale with Payment Mode = Cheque. Set Due Date to tomorrow.
+  - **Expected**: A scheduled background task is created to trigger a notification at 9:00 AM on the Due Date.
+- **TC-NOTIF-05: Schedule Cheque Reminder (Purchase)**
+  - **Steps**: Record a Purchase with Payment Mode = Cheque. Set Due Date to next week.
+  - **Expected**: A scheduled background task is created to trigger a notification at 9:00 AM on the Due Date.
+- **TC-NOTIF-06: Reminder Trigger (Simulated)**
+  - **Steps**: Change device time to 9:01 AM on the scheduled Due Date (or create a cheque due in 1 minute for testing).
+  - **Expected**: "Cheque Due Reminder" notification appears.
+

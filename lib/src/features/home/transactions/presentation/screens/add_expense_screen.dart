@@ -33,6 +33,7 @@ import 'package:ledgify/src/features/home/parties/presentation/cubit/party_cubit
 import 'package:uuid/uuid.dart';
 import 'package:ledgify/src/app/presentation/widgets/app_image_picker.dart';
 import 'dart:typed_data';
+import 'package:ledgify/src/core/services/local_notification_service.dart';
 
 @RoutePage()
 class AddExpensePage extends StatefulWidget {
@@ -1415,6 +1416,30 @@ class _AddExpensePageState extends State<AddExpensePage> {
             txn: txn,
             triggerSync: false,
           );
+
+          // Schedule notification at 9:30 AM on due date
+          if (_selectedChequeDueDate != null) {
+            final dueDate = _selectedChequeDueDate!;
+            final scheduledTime = DateTime(
+              dueDate.year,
+              dueDate.month,
+              dueDate.day,
+              9, // 9:30 AM
+              30,
+            );
+            if (scheduledTime.isAfter(DateTime.now())) {
+              final chequeNum = _chequeNumberController.text.trim();
+              final notifId = chequeValues['id'].hashCode.abs() % 100000;
+              LocalNotificationService().scheduleNotification(
+                id: notifId,
+                title: 'Cheque Due Today',
+                body:
+                    'Cheque #$chequeNum of Rs. ${CurrencyFormatter.format(_grandTotal, withDecimals: true)} is due today. Bank opens at 10 AM.',
+                scheduledDate: scheduledTime,
+                payload: 'cheque_due_$chequeNum',
+              );
+            }
+          }
         }
       });
 

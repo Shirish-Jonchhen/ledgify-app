@@ -1,3 +1,4 @@
+import 'package:ledgify/src/core/services/local_notification_service.dart';
 import 'package:ledgify/src/core/utils/snackbar_utils.dart';
 import 'dart:math';
 
@@ -594,6 +595,24 @@ class _DashboardPageState extends State<DashboardPage> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
+        // ElevatedButton(
+        //   onPressed: () {
+        //     print("Notification sent");
+        //     // LocalNotificationService().scheduleNotification(
+        //     //   id: 1,
+        //     //   title: 'Test Notification',
+        //     //   body: 'This is a test notification.',
+        //     //   scheduledDate: DateTime.now().add(const Duration(seconds: 3)),
+        //     // );
+        //     LocalNotificationService().showImmediateNotification(
+        //       id: 1,
+        //       title: 'Test Notification',
+        //       body: 'This is a test notification.',
+        //       payload: 'test',
+        //     );
+        //   },
+        //   child: Text("Notificaiton Scheduled after 3 sec"),
+        // ),
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: 20),
           child: Row(
@@ -793,11 +812,11 @@ class _DashboardPageState extends State<DashboardPage> {
                   context,
                 ).copyWith(color: Colors.white.withOpacity(0.9)),
               ),
-              Icon(
-                Icons.more_horiz,
-                color: Colors.white.withOpacity(0.6),
-                size: 16,
-              ),
+              // Icon(
+              //   Icons.more_horiz,
+              //   color: Colors.white.withOpacity(0.6),
+              //   size: 16,
+              // ),
             ],
           ),
           Text(
@@ -941,25 +960,25 @@ class _DashboardPageState extends State<DashboardPage> {
                         ),
                       ),
                     ),
-                    10.width,
-                    Container(
-                      padding: 8.padAll,
-                      decoration: BoxDecoration(
-                        shape: BoxShape.circle,
-                        border: Border.all(
-                          color: Theme.of(context).brightness == Brightness.dark
-                              ? const Color(0xFF293046)
-                              : AppColors.borderLight,
-                        ),
-                      ),
-                      child: Icon(
-                        Icons.notifications_none_rounded,
-                        color: Theme.of(context).brightness == Brightness.dark
-                            ? Colors.white
-                            : AppColors.textPrimary,
-                        size: 20,
-                      ),
-                    ),
+                    // 10.width,
+                    // Container(
+                    //   padding: 8.padAll,
+                    //   decoration: BoxDecoration(
+                    //     shape: BoxShape.circle,
+                    //     border: Border.all(
+                    //       color: Theme.of(context).brightness == Brightness.dark
+                    //           ? const Color(0xFF293046)
+                    //           : AppColors.borderLight,
+                    //     ),
+                    //   ),
+                    //   child: Icon(
+                    //     Icons.notifications_none_rounded,
+                    //     color: Theme.of(context).brightness == Brightness.dark
+                    //         ? Colors.white
+                    //         : AppColors.textPrimary,
+                    //     size: 20,
+                    //   ),
+                    // ),
                   ],
                 ),
               ],

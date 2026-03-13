@@ -14,7 +14,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$ProductEntity {
 
- String get id; String get name; String? get organizationId; String? get type; double? get defaultSellingPrice; double? get costPrice; String? get unitId; double? get unitFactor; double? get stock; DateTime? get createdAt; DateTime? get updatedAt;
+ String get id; String get name; String? get organizationId; String? get type; double? get defaultSellingPrice; double? get costPrice; String? get unitId; double? get unitFactor; double? get stock; double? get lowStockLimit; DateTime? get createdAt; DateTime? get updatedAt;
 /// Create a copy of ProductEntity
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -25,16 +25,16 @@ $ProductEntityCopyWith<ProductEntity> get copyWith => _$ProductEntityCopyWithImp
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProductEntity&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.organizationId, organizationId) || other.organizationId == organizationId)&&(identical(other.type, type) || other.type == type)&&(identical(other.defaultSellingPrice, defaultSellingPrice) || other.defaultSellingPrice == defaultSellingPrice)&&(identical(other.costPrice, costPrice) || other.costPrice == costPrice)&&(identical(other.unitId, unitId) || other.unitId == unitId)&&(identical(other.unitFactor, unitFactor) || other.unitFactor == unitFactor)&&(identical(other.stock, stock) || other.stock == stock)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProductEntity&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.organizationId, organizationId) || other.organizationId == organizationId)&&(identical(other.type, type) || other.type == type)&&(identical(other.defaultSellingPrice, defaultSellingPrice) || other.defaultSellingPrice == defaultSellingPrice)&&(identical(other.costPrice, costPrice) || other.costPrice == costPrice)&&(identical(other.unitId, unitId) || other.unitId == unitId)&&(identical(other.unitFactor, unitFactor) || other.unitFactor == unitFactor)&&(identical(other.stock, stock) || other.stock == stock)&&(identical(other.lowStockLimit, lowStockLimit) || other.lowStockLimit == lowStockLimit)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,id,name,organizationId,type,defaultSellingPrice,costPrice,unitId,unitFactor,stock,createdAt,updatedAt);
+int get hashCode => Object.hash(runtimeType,id,name,organizationId,type,defaultSellingPrice,costPrice,unitId,unitFactor,stock,lowStockLimit,createdAt,updatedAt);
 
 @override
 String toString() {
-  return 'ProductEntity(id: $id, name: $name, organizationId: $organizationId, type: $type, defaultSellingPrice: $defaultSellingPrice, costPrice: $costPrice, unitId: $unitId, unitFactor: $unitFactor, stock: $stock, createdAt: $createdAt, updatedAt: $updatedAt)';
+  return 'ProductEntity(id: $id, name: $name, organizationId: $organizationId, type: $type, defaultSellingPrice: $defaultSellingPrice, costPrice: $costPrice, unitId: $unitId, unitFactor: $unitFactor, stock: $stock, lowStockLimit: $lowStockLimit, createdAt: $createdAt, updatedAt: $updatedAt)';
 }
 
 
@@ -45,7 +45,7 @@ abstract mixin class $ProductEntityCopyWith<$Res>  {
   factory $ProductEntityCopyWith(ProductEntity value, $Res Function(ProductEntity) _then) = _$ProductEntityCopyWithImpl;
 @useResult
 $Res call({
- String id, String name, String? organizationId, String? type, double? defaultSellingPrice, double? costPrice, String? unitId, double? unitFactor, double? stock, DateTime? createdAt, DateTime? updatedAt
+ String id, String name, String? organizationId, String? type, double? defaultSellingPrice, double? costPrice, String? unitId, double? unitFactor, double? stock, double? lowStockLimit, DateTime? createdAt, DateTime? updatedAt
 });
 
 
@@ -62,7 +62,7 @@ class _$ProductEntityCopyWithImpl<$Res>
 
 /// Create a copy of ProductEntity
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? name = null,Object? organizationId = freezed,Object? type = freezed,Object? defaultSellingPrice = freezed,Object? costPrice = freezed,Object? unitId = freezed,Object? unitFactor = freezed,Object? stock = freezed,Object? createdAt = freezed,Object? updatedAt = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? name = null,Object? organizationId = freezed,Object? type = freezed,Object? defaultSellingPrice = freezed,Object? costPrice = freezed,Object? unitId = freezed,Object? unitFactor = freezed,Object? stock = freezed,Object? lowStockLimit = freezed,Object? createdAt = freezed,Object? updatedAt = freezed,}) {
   return _then(_self.copyWith(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
@@ -73,6 +73,7 @@ as double?,costPrice: freezed == costPrice ? _self.costPrice : costPrice // igno
 as double?,unitId: freezed == unitId ? _self.unitId : unitId // ignore: cast_nullable_to_non_nullable
 as String?,unitFactor: freezed == unitFactor ? _self.unitFactor : unitFactor // ignore: cast_nullable_to_non_nullable
 as double?,stock: freezed == stock ? _self.stock : stock // ignore: cast_nullable_to_non_nullable
+as double?,lowStockLimit: freezed == lowStockLimit ? _self.lowStockLimit : lowStockLimit // ignore: cast_nullable_to_non_nullable
 as double?,createdAt: freezed == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
 as DateTime?,updatedAt: freezed == updatedAt ? _self.updatedAt : updatedAt // ignore: cast_nullable_to_non_nullable
 as DateTime?,
@@ -160,10 +161,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  String name,  String? organizationId,  String? type,  double? defaultSellingPrice,  double? costPrice,  String? unitId,  double? unitFactor,  double? stock,  DateTime? createdAt,  DateTime? updatedAt)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  String name,  String? organizationId,  String? type,  double? defaultSellingPrice,  double? costPrice,  String? unitId,  double? unitFactor,  double? stock,  double? lowStockLimit,  DateTime? createdAt,  DateTime? updatedAt)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case ProductEntityModel() when $default != null:
-return $default(_that.id,_that.name,_that.organizationId,_that.type,_that.defaultSellingPrice,_that.costPrice,_that.unitId,_that.unitFactor,_that.stock,_that.createdAt,_that.updatedAt);case _:
+return $default(_that.id,_that.name,_that.organizationId,_that.type,_that.defaultSellingPrice,_that.costPrice,_that.unitId,_that.unitFactor,_that.stock,_that.lowStockLimit,_that.createdAt,_that.updatedAt);case _:
   return orElse();
 
 }
@@ -181,10 +182,10 @@ return $default(_that.id,_that.name,_that.organizationId,_that.type,_that.defaul
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  String name,  String? organizationId,  String? type,  double? defaultSellingPrice,  double? costPrice,  String? unitId,  double? unitFactor,  double? stock,  DateTime? createdAt,  DateTime? updatedAt)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  String name,  String? organizationId,  String? type,  double? defaultSellingPrice,  double? costPrice,  String? unitId,  double? unitFactor,  double? stock,  double? lowStockLimit,  DateTime? createdAt,  DateTime? updatedAt)  $default,) {final _that = this;
 switch (_that) {
 case ProductEntityModel():
-return $default(_that.id,_that.name,_that.organizationId,_that.type,_that.defaultSellingPrice,_that.costPrice,_that.unitId,_that.unitFactor,_that.stock,_that.createdAt,_that.updatedAt);case _:
+return $default(_that.id,_that.name,_that.organizationId,_that.type,_that.defaultSellingPrice,_that.costPrice,_that.unitId,_that.unitFactor,_that.stock,_that.lowStockLimit,_that.createdAt,_that.updatedAt);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -201,10 +202,10 @@ return $default(_that.id,_that.name,_that.organizationId,_that.type,_that.defaul
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  String name,  String? organizationId,  String? type,  double? defaultSellingPrice,  double? costPrice,  String? unitId,  double? unitFactor,  double? stock,  DateTime? createdAt,  DateTime? updatedAt)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  String name,  String? organizationId,  String? type,  double? defaultSellingPrice,  double? costPrice,  String? unitId,  double? unitFactor,  double? stock,  double? lowStockLimit,  DateTime? createdAt,  DateTime? updatedAt)?  $default,) {final _that = this;
 switch (_that) {
 case ProductEntityModel() when $default != null:
-return $default(_that.id,_that.name,_that.organizationId,_that.type,_that.defaultSellingPrice,_that.costPrice,_that.unitId,_that.unitFactor,_that.stock,_that.createdAt,_that.updatedAt);case _:
+return $default(_that.id,_that.name,_that.organizationId,_that.type,_that.defaultSellingPrice,_that.costPrice,_that.unitId,_that.unitFactor,_that.stock,_that.lowStockLimit,_that.createdAt,_that.updatedAt);case _:
   return null;
 
 }
@@ -216,7 +217,7 @@ return $default(_that.id,_that.name,_that.organizationId,_that.type,_that.defaul
 
 
 class ProductEntityModel extends ProductEntity {
-  const ProductEntityModel({required this.id, required this.name, this.organizationId, this.type, this.defaultSellingPrice, this.costPrice, this.unitId, this.unitFactor, this.stock, this.createdAt, this.updatedAt}): super._();
+  const ProductEntityModel({required this.id, required this.name, this.organizationId, this.type, this.defaultSellingPrice, this.costPrice, this.unitId, this.unitFactor, this.stock, this.lowStockLimit, this.createdAt, this.updatedAt}): super._();
   
 
 @override final  String id;
@@ -228,6 +229,7 @@ class ProductEntityModel extends ProductEntity {
 @override final  String? unitId;
 @override final  double? unitFactor;
 @override final  double? stock;
+@override final  double? lowStockLimit;
 @override final  DateTime? createdAt;
 @override final  DateTime? updatedAt;
 
@@ -241,16 +243,16 @@ $ProductEntityModelCopyWith<ProductEntityModel> get copyWith => _$ProductEntityM
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProductEntityModel&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.organizationId, organizationId) || other.organizationId == organizationId)&&(identical(other.type, type) || other.type == type)&&(identical(other.defaultSellingPrice, defaultSellingPrice) || other.defaultSellingPrice == defaultSellingPrice)&&(identical(other.costPrice, costPrice) || other.costPrice == costPrice)&&(identical(other.unitId, unitId) || other.unitId == unitId)&&(identical(other.unitFactor, unitFactor) || other.unitFactor == unitFactor)&&(identical(other.stock, stock) || other.stock == stock)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProductEntityModel&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.organizationId, organizationId) || other.organizationId == organizationId)&&(identical(other.type, type) || other.type == type)&&(identical(other.defaultSellingPrice, defaultSellingPrice) || other.defaultSellingPrice == defaultSellingPrice)&&(identical(other.costPrice, costPrice) || other.costPrice == costPrice)&&(identical(other.unitId, unitId) || other.unitId == unitId)&&(identical(other.unitFactor, unitFactor) || other.unitFactor == unitFactor)&&(identical(other.stock, stock) || other.stock == stock)&&(identical(other.lowStockLimit, lowStockLimit) || other.lowStockLimit == lowStockLimit)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,id,name,organizationId,type,defaultSellingPrice,costPrice,unitId,unitFactor,stock,createdAt,updatedAt);
+int get hashCode => Object.hash(runtimeType,id,name,organizationId,type,defaultSellingPrice,costPrice,unitId,unitFactor,stock,lowStockLimit,createdAt,updatedAt);
 
 @override
 String toString() {
-  return 'ProductEntity(id: $id, name: $name, organizationId: $organizationId, type: $type, defaultSellingPrice: $defaultSellingPrice, costPrice: $costPrice, unitId: $unitId, unitFactor: $unitFactor, stock: $stock, createdAt: $createdAt, updatedAt: $updatedAt)';
+  return 'ProductEntity(id: $id, name: $name, organizationId: $organizationId, type: $type, defaultSellingPrice: $defaultSellingPrice, costPrice: $costPrice, unitId: $unitId, unitFactor: $unitFactor, stock: $stock, lowStockLimit: $lowStockLimit, createdAt: $createdAt, updatedAt: $updatedAt)';
 }
 
 
@@ -261,7 +263,7 @@ abstract mixin class $ProductEntityModelCopyWith<$Res> implements $ProductEntity
   factory $ProductEntityModelCopyWith(ProductEntityModel value, $Res Function(ProductEntityModel) _then) = _$ProductEntityModelCopyWithImpl;
 @override @useResult
 $Res call({
- String id, String name, String? organizationId, String? type, double? defaultSellingPrice, double? costPrice, String? unitId, double? unitFactor, double? stock, DateTime? createdAt, DateTime? updatedAt
+ String id, String name, String? organizationId, String? type, double? defaultSellingPrice, double? costPrice, String? unitId, double? unitFactor, double? stock, double? lowStockLimit, DateTime? createdAt, DateTime? updatedAt
 });
 
 
@@ -278,7 +280,7 @@ class _$ProductEntityModelCopyWithImpl<$Res>
 
 /// Create a copy of ProductEntity
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? name = null,Object? organizationId = freezed,Object? type = freezed,Object? defaultSellingPrice = freezed,Object? costPrice = freezed,Object? unitId = freezed,Object? unitFactor = freezed,Object? stock = freezed,Object? createdAt = freezed,Object? updatedAt = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? name = null,Object? organizationId = freezed,Object? type = freezed,Object? defaultSellingPrice = freezed,Object? costPrice = freezed,Object? unitId = freezed,Object? unitFactor = freezed,Object? stock = freezed,Object? lowStockLimit = freezed,Object? createdAt = freezed,Object? updatedAt = freezed,}) {
   return _then(ProductEntityModel(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
@@ -289,6 +291,7 @@ as double?,costPrice: freezed == costPrice ? _self.costPrice : costPrice // igno
 as double?,unitId: freezed == unitId ? _self.unitId : unitId // ignore: cast_nullable_to_non_nullable
 as String?,unitFactor: freezed == unitFactor ? _self.unitFactor : unitFactor // ignore: cast_nullable_to_non_nullable
 as double?,stock: freezed == stock ? _self.stock : stock // ignore: cast_nullable_to_non_nullable
+as double?,lowStockLimit: freezed == lowStockLimit ? _self.lowStockLimit : lowStockLimit // ignore: cast_nullable_to_non_nullable
 as double?,createdAt: freezed == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
 as DateTime?,updatedAt: freezed == updatedAt ? _self.updatedAt : updatedAt // ignore: cast_nullable_to_non_nullable
 as DateTime?,

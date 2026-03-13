@@ -424,6 +424,9 @@ extension GetItInjectableX on _i174.GetIt {
     gh.lazySingleton<_i281.LoginUseCase>(
       () => _i281.LoginUseCase(gh<_i961.AuthRepository>()),
     );
+    gh.lazySingleton<_i812.LogoutUseCase>(
+      () => _i812.LogoutUseCase(gh<_i961.AuthRepository>()),
+    );
     gh.lazySingleton<_i477.SendOrResendOtpUseCase>(
       () => _i477.SendOrResendOtpUseCase(gh<_i961.AuthRepository>()),
     );
@@ -432,9 +435,6 @@ extension GetItInjectableX on _i174.GetIt {
     );
     gh.lazySingleton<_i706.VerifyOtpUseCase>(
       () => _i706.VerifyOtpUseCase(gh<_i961.AuthRepository>()),
-    );
-    gh.lazySingleton<_i812.LogoutUseCase>(
-      () => _i812.LogoutUseCase(gh<_i961.AuthRepository>()),
     );
     gh.factory<_i428.FetchDbCubit>(
       () => _i428.FetchDbCubit(gh<_i541.FetchDbUseCase>()),

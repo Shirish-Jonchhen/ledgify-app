@@ -11,6 +11,7 @@ import 'firebase_options.dart';
 import 'src/core/di/injection.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'src/core/secret/env.dart';
+import 'src/core/services/local_notification_service.dart';
 
 class AppBlocObserver extends BlocObserver {
   @override
@@ -50,6 +51,10 @@ Future<void> bootstrap(FutureOr<Widget> Function() builder) async {
       );
 
       await Supabase.initialize(url: SUPABASE_URL, anonKey: SUPABASE_ANON_KEY);
+
+      final notifService = LocalNotificationService();
+      await notifService.init();
+      await notifService.requestPermissions();
 
       runApp(await builder());
     }, (error, stackTrace) => log(error.toString(), stackTrace: stackTrace));

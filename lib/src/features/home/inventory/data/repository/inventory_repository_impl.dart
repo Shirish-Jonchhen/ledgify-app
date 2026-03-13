@@ -241,9 +241,11 @@ class InventoryRepositoryImpl implements InventoryRepository {
     try {
       print('InventoryRepositoryImpl.deleteProduct $id');
       if (await _hasLinkedStockTransactions(id)) {
-        return Left(AppError.serverError(
-          message: 'Cannot delete product while transactions exist.',
-        ));
+        return Left(
+          AppError.serverError(
+            message: 'Cannot delete product while transactions exist.',
+          ),
+        );
       }
       final deleted = await DatabaseHelper.delete(
         'products',
@@ -290,7 +292,9 @@ class InventoryRepositoryImpl implements InventoryRepository {
       FROM stock_ledgers
       WHERE product_id = ?
     ''';
-    final result = await DatabaseHelper.rawQuery(query.replaceAll('\n', ' '), [productId]);
+    final result = await DatabaseHelper.rawQuery(query.replaceAll('\n', ' '), [
+      productId,
+    ]);
     if (result.isEmpty) return false;
     final count = int.tryParse(result.first['cnt']?.toString() ?? '0') ?? 0;
     return count > 0;

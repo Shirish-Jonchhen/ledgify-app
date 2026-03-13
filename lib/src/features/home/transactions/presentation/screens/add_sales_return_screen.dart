@@ -36,6 +36,7 @@ import 'package:ledgify/src/features/wallet/presentation/cubit/wallet_cubit/wall
 import 'package:ledgify/src/features/home/dashboard/presentation/cubit/dashboard_cubit/dashboard_cubit.dart';
 import 'package:ledgify/src/features/home/transactions/presentation/cubit/transaction_cubit/transaction_cubit.dart';
 import 'package:uuid/uuid.dart';
+import 'package:ledgify/src/core/services/local_notification_service.dart';
 
 @RoutePage()
 class AddSalesReturnPage extends StatefulWidget {
@@ -1681,6 +1682,30 @@ class _AddSalesReturnPageState extends State<AddSalesReturnPage> {
             txn: txn,
             triggerSync: false,
           );
+
+          // Schedule notification at 9:30 AM on due date
+          if (_selectedChequeDueDate != null) {
+            final dueDate = _selectedChequeDueDate!;
+            final scheduledTime = DateTime(
+              dueDate.year,
+              dueDate.month,
+              dueDate.day,
+              9, // 9:30 AM
+              30,
+            );
+            if (scheduledTime.isAfter(DateTime.now())) {
+              final chequeNum = _chequeNumberController.text.trim();
+              final notifId = chequeValues['id'].hashCode.abs() % 100000;
+              LocalNotificationService().scheduleNotification(
+                id: notifId,
+                title: 'Cheque Due Today',
+                body:
+                    'Cheque #$chequeNum of Rs. ${CurrencyFormatter.format(paid, withDecimals: true)} is due today. Bank opens at 10 AM.',
+                scheduledDate: scheduledTime,
+                payload: 'cheque_due_$chequeNum',
+              );
+            }
+          }
         }
       });
 

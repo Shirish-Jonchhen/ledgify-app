@@ -36,6 +36,7 @@ import 'package:ledgify/src/features/wallet/presentation/cubit/wallet_cubit/wall
 import 'package:ledgify/src/features/home/dashboard/presentation/cubit/dashboard_cubit/dashboard_cubit.dart';
 import 'package:ledgify/src/features/home/transactions/presentation/cubit/transaction_cubit/transaction_cubit.dart';
 import 'package:uuid/uuid.dart';
+import 'package:ledgify/src/core/services/local_notification_service.dart';
 
 @RoutePage()
 class AddSalePage extends StatefulWidget {
@@ -1406,6 +1407,18 @@ class _AddSalePageState extends State<AddSalePage> {
                 txn: txn,
                 triggerSync: false,
               );
+              if (newStock <= 5) {
+                // Determine a safe integer ID from a hashcode
+                final notifId =
+                    line.productId.hashCode ^
+                    DateTime.now().millisecondsSinceEpoch;
+                LocalNotificationService().showImmediateNotification(
+                  id: (notifId % 100000).abs(),
+                  title: 'Low Stock Warning',
+                  body:
+                      '${line.productName} is running low on stock. Current balance: $newStock.',
+                );
+              }
             }
           }
         }
